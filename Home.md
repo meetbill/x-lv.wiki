@@ -1,4 +1,7 @@
 Welcome to the xinglv wiki!
+
+> * [他山之石](https://github.com/meetbill/x-lv/wiki/stone)
+
 ```
 #base on :http://stackoverflow.com/questions/136168/get-last-n-lines-of-a-file-with-python-similar-to-tail
 def tail(fpath, lines_2find=20):

@@ -21,3 +21,4 @@ def tail(fpath, lines_2find=20):
 
 相关实现
 * [获取文件 inode](https://github.com/meetbill/x-lv/wiki/inode)
+* [tell & seek](https://github.com/meetbill/x-lv/wiki/tell_seek)

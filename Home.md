@@ -18,3 +18,6 @@ def tail(fpath, lines_2find=20):
     line_list = list(the_file.readlines())
     return line_list[-lines_2find:]
 ```
+
+相关实现
+* [获取文件 inode](https://github.com/meetbill/x-lv)

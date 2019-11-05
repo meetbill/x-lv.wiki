@@ -6,4 +6,4 @@
 ## 日志传输
 > * Cloudera 开发的实时日志收集系统 [flume](https://github.com/apache/flume) (Java)
 >   * 缺点:每个日志队列只能发往一个下游（多使用方时日志需要发多份）
-> * Facebook 开源的分布式日志收集系统 [scribe](https://github.com/facebookarchive/scribe) (C++)【推荐】
+> * Facebook 开源的分布式日志收集系统 [scribe](https://github.com/facebookarchive/scribe) (C++)【推荐】OMP 使用的此组件
